@@ -1,0 +1,187 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff5f8;
+    color: #40333a;
+    line-height: 1.7;
+}
+
+/* Navigation */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #f6d6e2;
+    border-bottom: 2px solid #edb9ce;
+}
+
+header h2 {
+    color: #a94770;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #603d4d;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #c04479;
+}
+
+/* Home */
+.home {
+    padding: 100px 10%;
+    text-align: center;
+    background: linear-gradient(135deg, #ffe5ee, #f8c9dc);
+}
+
+.welcome {
+    color: #a94770;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.home h1 {
+    font-size: 46px;
+    margin: 15px 0;
+    color: #513343;
+}
+
+.home h1 span {
+    color: #bd5480;
+}
+
+.home p:last-child {
+    max-width: 550px;
+    margin: auto;
+}
+
+/* About */
+.about {
+    margin: 55px 8%;
+    padding: 40px;
+    background: white;
+    border-radius: 18px;
+    border-left: 6px solid #d77b9f;
+    box-shadow: 0 5px 18px #e9cbd6;
+    text-align: center;
+}
+
+.about h2,
+.interests h2 {
+    color: #b34f79;
+    margin-bottom: 18px;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+}
+
+/* Interests */
+.interests {
+    padding: 45px 8%;
+    text-align: center;
+}
+
+.interest-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.interest-list p {
+    background: white;
+    border: 1px solid #efc0d2;
+    border-radius: 12px;
+    padding: 15px 22px;
+    min-width: 150px;
+    box-shadow: 0 3px 10px #eed5df;
+    transition: 0.3s;
+}
+
+.interest-list p:hover {
+    background: #f8d9e5;
+    transform: translateY(-4px);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 22px;
+    background: #f6d6e2;
+    color: #704457;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    header {
+        padding: 20px 5%;
+    }
+
+    nav {
+        gap: 18px;
+    }
+
+    .home {
+        padding: 80px 7%;
+    }
+
+    .home h1 {
+        font-size: 36px;
+    }
+}
+
+/* Phone */
+@media (max-width: 480px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav {
+        gap: 25px;
+    }
+
+    .home {
+        padding: 75px 6%;
+    }
+
+    .home h1 {
+        font-size: 32px;
+    }
+
+    .about {
+        margin: 35px 5%;
+        padding: 28px 20px;
+    }
+
+    .interests {
+        padding: 40px 5%;
+    }
+
+    .interest-list {
+        gap: 12px;
+    }
+
+    .interest-list p {
+        min-width: 0;
+        width: 100%;
+        padding: 12px;
+    }
+}
